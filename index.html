@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isaac Beach — Video Editor & Filmmaker</title>
+  <meta name="description" content="Isaac Beach is a video editor and filmmaker based in Portland, Oregon. Music videos and live films for Wednesday, Jeff Tweedy, Creedence Clearwater Revival, Team Dresch, Daffo, and more.">
+  <meta property="og:title" content="Isaac Beach — Video Editor & Filmmaker">
+  <meta property="og:description" content="Music videos and live films, edited, directed, and shot by Isaac Beach.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://isaacbeach.com/">
+  <meta property="og:site_name" content="Isaac Beach">
+  <meta property="og:image" content="https://isaacbeach.com/share.png?v=6">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Isaac Beach, video editor and filmmaker">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://isaacbeach.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0f0e0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="preconnect" href="https://i.vimeocdn.com">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://isaacbeach.com/#isaac",
+      "name": "Isaac Beach",
+      "url": "https://isaacbeach.com/",
+      "jobTitle": "Video editor and filmmaker",
+      "description": "Video editor and filmmaker based in Portland, Oregon, working mostly in music videos and live films.",
+      "image": "https://isaacbeach.com/share.png?v=6",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Portland",
+        "addressRegion": "OR",
+        "addressCountry": "US"
+      },
+      "knowsAbout": [
+        "Film editing",
+        "Music videos",
+        "Directing",
+        "Cinematography"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/isaacincorporated/",
+        "https://www.linkedin.com/in/isaac-beach-01540220b/",
+        "https://vimeo.com/isaacbeach",
+        "https://www.youtube.com/playlist?list=PLlnk_Zb6ppRXsXlz0fOWTBOx2Yk30Ws5K"
+      ]
+    },
+    {
+      "@type": "Movie",
+      "@id": "https://isaacbeach.com/#perfect-circle",
+      "name": "Perfect Circle (this is not an R.E.M. documentary)",
+      "url": "https://festival.sundance.org/program/film/6b12d8f1975e3c5ee4d98790",
+      "genre": "Documentary",
+      "duration": "PT1H55M",
+      "image": "https://isaacbeach.com/images/perfect-circle.jpg",
+      "countryOfOrigin": { "@type": "Country", "name": "United States" },
+      "inLanguage": "en",
+      "director": { "@type": "Person", "name": "Lance Bangs" },
+      "editor": { "@id": "https://isaacbeach.com/#isaac" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://isaacbeach.com/#site",
+      "url": "https://isaacbeach.com/",
+      "name": "Isaac Beach",
+      "about": {
+        "@id": "https://isaacbeach.com/#isaac"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://isaacbeach.com/#page",
+      "url": "https://isaacbeach.com/",
+      "name": "Isaac Beach — Video Editor & Filmmaker",
+      "isPartOf": {
+        "@id": "https://isaacbeach.com/#site"
+      },
+      "mainEntity": {
+        "@id": "https://isaacbeach.com/#isaac"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="top">
+    <a class="top__name" href="#">Isaac Beach</a>
+    <nav class="top__nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero__role">Video editor &amp; filmmaker <span class="hero__place">Portland, OR</span></p>
+      <h1 class="hero__name">Isaac <br>Beach</h1>
+
+      <a class="news" href="https://festival.sundance.org/program/film/6b12d8f1975e3c5ee4d98790" target="_blank" rel="noopener">
+        <img class="news__img" src="images/perfect-circle.jpg" width="1600" height="900" alt="Still from Perfect Circle (this is not an R.E.M. documentary): two singers share a stage under blue spotlights, with the Sundance Film Festival 2027 Official Selection laurel." decoding="async" fetchpriority="high">
+        <span class="news__cap">
+          <span class="news__tag">Sundance 2027 · Premieres</span>
+          <span class="news__title">Perfect Circle <span class="news__sub">(this is not an R.E.M. documentary)</span></span>
+          <span class="news__meta">Editor, camera operator  ·  Dir. Lance Bangs  ·  115 min</span>
+        </span>
+      </a>
+
+      <div class="timeline" aria-label="All work, laid out as an edit timeline">
+        <div class="timeline__scroll">
+          <div class="timeline__inner">
+            <div class="timeline__ruler" id="ruler" aria-hidden="true"></div>
+            <div class="timeline__track" id="track">
+              <div class="timeline__playhead" id="playhead" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <p class="timeline__readout" id="readout" aria-live="off"></p>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-head">
+        <h2>Work</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter work by role"></div>
+      </div>
+      <!-- THE WORK. To add a video, copy one whole <li class="card"> … </li> block and change
+           its details. data-roles takes any of: edit direct camera. Order here is the order shown.
+           data-focus (optional) slides the timeline thumbnail sideways: 0% shows the left
+           edge, 50% the middle (the default), 100% the right edge. -->
+      <ol class="grid" id="grid">
+        <li class="card" data-roles="edit" data-time="4:15" data-year="2025" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=E8cKoQqdtwA" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/E8cKoQqdtwA/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">4:15</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Wednesday</span>
+            <span class="card__title">Townies</span>
+            <span class="card__meta">Editor  ·  Dir. Lance Bangs  ·  2025</span>
+          </a>
+          <meta itemprop="name" content="Wednesday — Townies">
+          <meta itemprop="description" content="Wednesday — Townies (2025). Isaac Beach: editor. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2025-09-19T07:00:06-07:00">
+          <meta itemprop="duration" content="PT4M15S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/E8cKoQqdtwA">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-focus="15%" data-roles="edit camera" data-time="2:44" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=DOO0sYwauBY" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/DOO0sYwauBY/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">2:44</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Creedence Clearwater Revival</span>
+            <span class="card__title">Have You Ever Seen the Rain (For the Love of Dogs)</span>
+            <span class="card__meta">Editor, camera operator  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Creedence Clearwater Revival — Have You Ever Seen the Rain (For the Love of Dogs)">
+          <meta itemprop="description" content="Creedence Clearwater Revival — Have You Ever Seen the Rain (For the Love of Dogs) (2026). Isaac Beach: editor, camera operator. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-04-11T08:00:19-07:00">
+          <meta itemprop="duration" content="PT2M44S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/DOO0sYwauBY">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="7:11" data-year="2025" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=gx4eUAlxcC8" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/gx4eUAlxcC8/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">7:11</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Jeff Tweedy</span>
+            <span class="card__title">Feel Free</span>
+            <span class="card__meta">Editor  ·  Dir. Lance Bangs  ·  2025</span>
+          </a>
+          <meta itemprop="name" content="Jeff Tweedy — Feel Free">
+          <meta itemprop="description" content="Jeff Tweedy — Feel Free (2025). Isaac Beach: editor. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2025-08-19T05:07:15-07:00">
+          <meta itemprop="duration" content="PT7M11S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/gx4eUAlxcC8">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit direct camera" data-time="3:03" data-year="2025" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=f6KteA30Pgc" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/f6KteA30Pgc/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">3:03</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Celebrity Telethon</span>
+            <span class="card__title">Skin Flicks</span>
+            <span class="card__meta">Co-director, editor, camera operator  ·  Dir. Mark Habegger, Isaac Beach, and Jack Habegger  ·  2025</span>
+          </a>
+          <meta itemprop="name" content="Celebrity Telethon — Skin Flicks">
+          <meta itemprop="description" content="Celebrity Telethon — Skin Flicks (2025). Isaac Beach: co-director, editor, camera operator. Directed by Mark Habegger, Isaac Beach, and Jack Habegger.">
+          <meta itemprop="uploadDate" content="2025-11-14T00:19:23-08:00">
+          <meta itemprop="duration" content="PT3M3S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/f6KteA30Pgc">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="3:04" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=aNOO-TDGvgk" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/aNOO-TDGvgk/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">3:04</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Creedence Clearwater Revival</span>
+            <span class="card__title">Have You Ever Seen the Rain (A Postcard from Oregon)</span>
+            <span class="card__meta">Editor  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Creedence Clearwater Revival — Have You Ever Seen the Rain (A Postcard from Oregon)">
+          <meta itemprop="description" content="Creedence Clearwater Revival — Have You Ever Seen the Rain (A Postcard from Oregon) (2026). Isaac Beach: editor. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-07-24T08:49:46-07:00">
+          <meta itemprop="duration" content="PT3M4S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/aNOO-TDGvgk">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit camera" data-time="3:10" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=NzyNQh0sZoA" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/NzyNQh0sZoA/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">3:10</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Growing Pains</span>
+            <span class="card__title">Swimming</span>
+            <span class="card__meta">Editor, camera operator  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Growing Pains — Swimming">
+          <meta itemprop="description" content="Growing Pains — Swimming (2026). Isaac Beach: editor, camera operator. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-05-13T21:00:21-07:00">
+          <meta itemprop="duration" content="PT3M10S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/NzyNQh0sZoA">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit direct camera" data-time="3:57" data-year="2025" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=tlWMhIM6WhA" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/tlWMhIM6WhA/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">3:57</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Celebrity Telethon</span>
+            <span class="card__title">Rock ’N’ Roll Matinee</span>
+            <span class="card__meta">Co-director, editor, camera operator  ·  Dir. Mark Habegger, Isaac Beach, and Jack Habegger  ·  2025</span>
+          </a>
+          <meta itemprop="name" content="Celebrity Telethon — Rock ’N’ Roll Matinee">
+          <meta itemprop="description" content="Celebrity Telethon — Rock ’N’ Roll Matinee (2025). Isaac Beach: co-director, editor, camera operator. Directed by Mark Habegger, Isaac Beach, and Jack Habegger.">
+          <meta itemprop="uploadDate" content="2025-10-16T23:40:44-07:00">
+          <meta itemprop="duration" content="PT3M57S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/tlWMhIM6WhA">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="2:53" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=96ry3nEYSe8" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/96ry3nEYSe8/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">2:53</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Daffo</span>
+            <span class="card__title">I Couldn’t Say It to Your Face</span>
+            <span class="card__meta">Editor  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Daffo — I Couldn’t Say It to Your Face">
+          <meta itemprop="description" content="Daffo — I Couldn’t Say It to Your Face (2026). Isaac Beach: editor. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-01-27T21:00:06-08:00">
+          <meta itemprop="duration" content="PT2M53S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/96ry3nEYSe8">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-focus="90%" data-roles="edit camera" data-time="3:24" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=18Lm3PHx108" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/18Lm3PHx108/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">3:24</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Team Dresch</span>
+            <span class="card__title">Heard a Bang</span>
+            <span class="card__meta">Editor, camera operator  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Team Dresch — Heard a Bang">
+          <meta itemprop="description" content="Team Dresch — Heard a Bang (2026). Isaac Beach: editor, camera operator. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-09-18T01:02:13-07:00">
+          <meta itemprop="duration" content="PT3M24S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/18Lm3PHx108">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="camera" data-time="4:13" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=27t2rerrUTo" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/27t2rerrUTo/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">4:13</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Portugal. The Man</span>
+            <span class="card__title">You Can Count On Me (Music Inspired by LAIKA’s Wildwood)</span>
+            <span class="card__meta">Camera operator  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Portugal. The Man — You Can Count On Me (Music Inspired by LAIKA’s Wildwood)">
+          <meta itemprop="description" content="Portugal. The Man — You Can Count On Me (Music Inspired by LAIKA’s Wildwood) (2026). Isaac Beach: camera operator. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-10-15T21:01:11-07:00">
+          <meta itemprop="duration" content="PT4M13S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/27t2rerrUTo">
+          <link itemprop="contributor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="camera" data-time="4:00" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=5kCv95gBJOk" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/5kCv95gBJOk/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">4:00</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Social Distortion</span>
+            <span class="card__title">Born To Kill</span>
+            <span class="card__meta">Camera operator  ·  Dir. Lance Bangs  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Social Distortion — Born To Kill">
+          <meta itemprop="description" content="Social Distortion — Born To Kill (2026). Isaac Beach: camera operator. Directed by Lance Bangs.">
+          <meta itemprop="uploadDate" content="2026-02-25T06:00:06-08:00">
+          <meta itemprop="duration" content="PT4M">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/5kCv95gBJOk">
+          <link itemprop="contributor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit camera" data-time="1:54" data-year="2024" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=9qUh0-e8vZY" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/9qUh0-e8vZY/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">1:54</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Retail Simps</span>
+            <span class="card__title">Weapon of the Mystic (Live at Total Punk Corporate Retreat)</span>
+            <span class="card__meta">Shot and edited  ·  2024</span>
+          </a>
+          <meta itemprop="name" content="Retail Simps — Weapon of the Mystic (Live at Total Punk Corporate Retreat)">
+          <meta itemprop="description" content="Retail Simps — Weapon of the Mystic (Live at Total Punk Corporate Retreat) (2024). Isaac Beach: shot and edited.">
+          <meta itemprop="uploadDate" content="2024-05-29T19:20:24-07:00">
+          <meta itemprop="duration" content="PT1M54S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/9qUh0-e8vZY">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit direct camera" data-time="2:47" data-year="2023" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=JpoWSYFFpVo" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/JpoWSYFFpVo/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">2:47</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Celebrity Telethon</span>
+            <span class="card__title">End Over End</span>
+            <span class="card__meta">Co-director, editor, camera operator  ·  Dir. Mark Habegger, Isaac Beach, and Jack Habegger  ·  2023</span>
+          </a>
+          <meta itemprop="name" content="Celebrity Telethon — End Over End">
+          <meta itemprop="description" content="Celebrity Telethon — End Over End (2023). Isaac Beach: co-director, editor, camera operator. Directed by Mark Habegger, Isaac Beach, and Jack Habegger.">
+          <meta itemprop="uploadDate" content="2023-06-30T00:00:10-07:00">
+          <meta itemprop="duration" content="PT2M47S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/JpoWSYFFpVo">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit direct camera" data-time="4:01" data-year="2023" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=LawejHQm_jU" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/LawejHQm_jU/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">4:01</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Celebrity Telethon</span>
+            <span class="card__title">So Easy</span>
+            <span class="card__meta">Co-director, editor, camera operator  ·  Dir. Mark Habegger, Isaac Beach, and Jack Habegger  ·  2023</span>
+          </a>
+          <meta itemprop="name" content="Celebrity Telethon — So Easy">
+          <meta itemprop="description" content="Celebrity Telethon — So Easy (2023). Isaac Beach: co-director, editor, camera operator. Directed by Mark Habegger, Isaac Beach, and Jack Habegger.">
+          <meta itemprop="uploadDate" content="2023-07-25T00:12:20-07:00">
+          <meta itemprop="duration" content="PT4M1S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/LawejHQm_jU">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-focus="0%" data-roles="edit direct" data-time="4:19" data-year="2022" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=CT2QQt7RSS4" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/CT2QQt7RSS4/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">4:19</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Raymond Richards</span>
+            <span class="card__title">Scleral Buckle</span>
+            <span class="card__meta">Director, editor  ·  2022</span>
+          </a>
+          <meta itemprop="name" content="Raymond Richards — Scleral Buckle">
+          <meta itemprop="description" content="Raymond Richards — Scleral Buckle (2022). Isaac Beach: director, editor.">
+          <meta itemprop="uploadDate" content="2022-09-29T21:00:19-07:00">
+          <meta itemprop="duration" content="PT4M19S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/CT2QQt7RSS4">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="2:34" data-year="2022" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=_E7gkBRA4sM" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/_E7gkBRA4sM/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">2:34</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Jo Dog &amp; Paul Black’s Sonic Boom</span>
+            <span class="card__title">You’re Home</span>
+            <span class="card__meta">Editor  ·  Dir. Mark Habegger  ·  2022</span>
+          </a>
+          <meta itemprop="name" content="Jo Dog &amp; Paul Black’s Sonic Boom — You’re Home">
+          <meta itemprop="description" content="Jo Dog &amp; Paul Black’s Sonic Boom — You’re Home (2022). Isaac Beach: editor. Directed by Mark Habegger.">
+          <meta itemprop="uploadDate" content="2022-04-15T04:11:53-07:00">
+          <meta itemprop="duration" content="PT2M34S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/_E7gkBRA4sM">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="4:47" data-year="2022" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=FIvZX_0vIqI" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/FIvZX_0vIqI/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">4:47</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Jo Dog &amp; Paul Black’s Sonic Boom</span>
+            <span class="card__title">Tree for Shade</span>
+            <span class="card__meta">Editor, assistant animator  ·  Dir. Mark Habegger  ·  2022</span>
+          </a>
+          <meta itemprop="name" content="Jo Dog &amp; Paul Black’s Sonic Boom — Tree for Shade">
+          <meta itemprop="description" content="Jo Dog &amp; Paul Black’s Sonic Boom — Tree for Shade (2022). Isaac Beach: editor, assistant animator. Directed by Mark Habegger.">
+          <meta itemprop="uploadDate" content="2022-05-26T02:01:05-07:00">
+          <meta itemprop="duration" content="PT4M47S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/FIvZX_0vIqI">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="3:42" data-year="2022" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=_ndnTXmjwhw" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/_ndnTXmjwhw/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">3:42</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Jo Dog &amp; Paul Black’s Sonic Boom</span>
+            <span class="card__title">Everybody Rains on My Parade</span>
+            <span class="card__meta">Editor  ·  2022</span>
+          </a>
+          <meta itemprop="name" content="Jo Dog &amp; Paul Black’s Sonic Boom — Everybody Rains on My Parade">
+          <meta itemprop="description" content="Jo Dog &amp; Paul Black’s Sonic Boom — Everybody Rains on My Parade (2022). Isaac Beach: editor.">
+          <meta itemprop="uploadDate" content="2022-03-23T04:29:01-07:00">
+          <meta itemprop="duration" content="PT3M42S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/_ndnTXmjwhw">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="0:31" data-year="2026" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://www.youtube.com/watch?v=Aai3p2gMLtU" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.ytimg.com/vi/Aai3p2gMLtU/maxresdefault.jpg" alt="" loading="lazy" decoding="async"><span class="card__time">0:31</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Sound Summit</span>
+            <span class="card__title">Jerry Harrison’s 50 Years of Talking Heads</span>
+            <span class="card__meta">Editor  ·  2026</span>
+          </a>
+          <meta itemprop="name" content="Sound Summit — Jerry Harrison’s 50 Years of Talking Heads">
+          <meta itemprop="description" content="Sound Summit — Jerry Harrison’s 50 Years of Talking Heads (2026). Isaac Beach: editor.">
+          <meta itemprop="uploadDate" content="2026-08-11T12:43:14-07:00">
+          <meta itemprop="duration" content="PT0M31S">
+          <meta itemprop="embedUrl" content="https://www.youtube.com/embed/Aai3p2gMLtU">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="0:36" data-year="2025" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://vimeo.com/1152739749" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.vimeocdn.com/video/2104431466-96612e4179d83fd2f6483d22e4ae4274f6ebdc211176fb885df7f5eadc0f0744-d_1280" alt="" loading="lazy" decoding="async"><span class="card__time">0:36</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Sound Summit</span>
+            <span class="card__title">2025 Festival Sizzle Reel</span>
+            <span class="card__meta">Editor  ·  2025</span>
+          </a>
+          <meta itemprop="name" content="Sound Summit — 2025 Festival Sizzle Reel">
+          <meta itemprop="description" content="Sound Summit — 2025 Festival Sizzle Reel (2025). Isaac Beach: editor.">
+          <meta itemprop="uploadDate" content="2026-01-08">
+          <meta itemprop="duration" content="PT0M36S">
+          <meta itemprop="embedUrl" content="https://player.vimeo.com/video/1152739749">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+        <li class="card" data-roles="edit" data-time="0:37" data-year="2024" itemscope itemtype="https://schema.org/VideoObject">
+          <a class="card__btn" href="https://vimeo.com/1029137758" itemprop="url">
+            <span class="card__img"><img itemprop="thumbnailUrl" src="https://i.vimeocdn.com/video/1949413063-2e2c274de66d22b798a8b4d7b96959d5f9268a6a4bf58de7cf0b5241075ab022-d_1280" alt="" loading="lazy" decoding="async"><span class="card__time">0:37</span><span class="card__play">Play</span></span>
+            <span class="card__n" aria-hidden="true"></span>
+            <span class="card__artist">Sound Summit</span>
+            <span class="card__title">2024 Festival Sizzle Reel</span>
+            <span class="card__meta">Editor  ·  2024</span>
+          </a>
+          <meta itemprop="name" content="Sound Summit — 2024 Festival Sizzle Reel">
+          <meta itemprop="description" content="Sound Summit — 2024 Festival Sizzle Reel (2024). Isaac Beach: editor.">
+          <meta itemprop="uploadDate" content="2024-11-13">
+          <meta itemprop="duration" content="PT0M37S">
+          <meta itemprop="embedUrl" content="https://player.vimeo.com/video/1029137758">
+          <link itemprop="editor" href="https://isaacbeach.com/#isaac">
+        </li>
+      </ol>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <div class="about__body">
+        <p class="about__lede">Isaac Beach is a video editor and filmmaker based in Portland, Oregon, known for editing music videos, live performances, and feature documentaries.</p>
+        <p>He has cut videos for Creedence Clearwater Revival, Wednesday, Jeff Tweedy, Team Dresch, and Daffo, frequently with director <a href="https://lancebangs.com/" target="_blank" rel="noopener">Lance Bangs</a>, whose feature film <a href="https://festival.sundance.org/program/film/6b12d8f1975e3c5ee4d98790" target="_blank" rel="noopener"><i>Perfect Circle (this is not an R.E.M. documentary)</i></a>, which Isaac worked as an editor and camera operator on, premieres at the 2027 Sundance Film Festival. A graduate of The Evergreen State College with a BA in Media Arts, Isaac is also the drummer for the Portland band <a href="https://celebritytelethon.bandcamp.com/" target="_blank" rel="noopener">Celebrity Telethon</a>.</p>
+      </div>
+      <dl class="about__facts" id="facts"></dl>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p class="contact__line">For editing, directing, and camera work. Based in Portland, OR.</p>
+      <ul class="contact__links" id="contact-links">
+        <li><a class="js-email" href="#contact" data-user="isaacbeach" data-domain="gmail.com">isaacbeach [at] gmail.com</a></li>
+        <li><a href="https://www.instagram.com/isaacincorporated/" target="_blank" rel="me noopener">Instagram ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/isaac-beach-01540220b/" target="_blank" rel="me noopener">LinkedIn ↗</a></li>
+        <li><a href="https://vimeo.com/isaacbeach" target="_blank" rel="me noopener">Vimeo ↗</a></li>
+        <li><a href="https://www.youtube.com/playlist?list=PLlnk_Zb6ppRXsXlz0fOWTBOx2Yk30Ws5K" target="_blank" rel="me noopener">YouTube ↗</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Isaac Beach</span>
+    <a href="#">Back to top ↑</a>
+  </footer>
+
+  <dialog class="player" id="player" aria-labelledby="player-title">
+    <form method="dialog" class="player__bar">
+      <p class="player__count" id="player-count"></p>
+      <button class="player__close" aria-label="Close video">Close ✕</button>
+    </form>
+    <div class="player__frame" id="player-frame"></div>
+    <div class="player__meta">
+      <div>
+        <h3 id="player-title"></h3>
+        <p class="player__credit" id="player-credit"></p>
+      </div>
+      <a class="player__yt" id="player-yt" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
